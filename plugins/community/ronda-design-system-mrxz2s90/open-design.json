@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "ronda-design-system-mrxz2s90",
+  "title": "Ronda Design System",
+  "version": "0.1.0",
+  "description": "**Inspiration:** Phantom Wallet + Betclic — premium fintech with crypto-native DNA.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
